@@ -64,6 +64,24 @@ const VIDEOS=[
   poster:{en:"media/adc-en.jpg",ar:"media/adc-ar.jpg"},
   title:{en:"Watch: attitude control (ADCS)",ar:"شاهد: التحكم في الاتجاه (ADCS)"},
   hint:{en:"Narrated lesson: sensors that know the attitude, reaction wheels, magnetorquers, thrusters, and the Kalman filter.",ar:"درس بالشرح الصوتي: حساسات بتعرف الاتجاه، عجلات رد الفعل، مغناطيسات التحكم، الدافعات، وفلتر كالمان."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-hoh",area:"space",before:"orbits",sub:"subVidHoh",
+  src:{en:"media/hoh-en.mp4",ar:"media/hoh-ar.mp4"},
+  poster:{en:"media/hoh-en.jpg",ar:"media/hoh-ar.jpg"},
+  title:{en:"Watch: Hohmann transfer and delta-v",ar:"شاهد: نقلة هومان ودلتا-في"},
+  hint:{en:"Narrated lesson: the two-burn move, transfer time, delta-v as fuel budget, and the rocket equation.",ar:"درس بالشرح الصوتي: النقلة بالحرقتين، زمن النقل، دلتا-في كميزانية وقود، ومعادلة الصاروخ."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-dop",area:"space",before:"orbits",sub:"subVidDop",
+  src:{en:"media/dop-en.mp4",ar:"media/dop-ar.mp4"},
+  poster:{en:"media/dop-en.jpg",ar:"media/dop-ar.jpg"},
+  title:{en:"Watch: ground stations and Doppler",ar:"شاهد: المحطات الأرضية ودوبلر"},
+  hint:{en:"Narrated lesson: passes over a station, line-of-sight windows, the Doppler shift, and how stations find satellites.",ar:"درس بالشرح الصوتي: العبور فوق المحطة، نافذة الرؤية، إزاحة دوبلر، وإزاي المحطة بتلاقي القمر."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-gns",area:"space",before:"orbits",sub:"subVidGns",
+  src:{en:"media/gns-en.mp4",ar:"media/gns-ar.mp4"},
+  poster:{en:"media/gns-en.jpg",ar:"media/gns-ar.jpg"},
+  title:{en:"Watch: GNSS constellations and accuracy",ar:"شاهد: كوكبات الملاحة والدقة"},
+  hint:{en:"Narrated lesson: GPS, GLONASS, Galileo, BeiDou, error sources, DOP geometry, and fixes from meters to centimeters.",ar:"درس بالشرح الصوتي: GPS وGLONASS وGalileo وBeiDou، مصادر الخطأ، هندسة DOP، وتصحيحات من أمتار لسنتيمترات."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -78,6 +96,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidKep="Video: Kepler";STR.ar.subVidKep="فيديو: كبلر";
  STR.en.subVidSat="Video: anatomy";STR.ar.subVidSat="فيديو: التشريح";
  STR.en.subVidAdc="Video: ADCS";STR.ar.subVidAdc="فيديو: ADCS";
+ STR.en.subVidHoh="Video: Hohmann";STR.ar.subVidHoh="فيديو: هومان";
+ STR.en.subVidDop="Video: Doppler";STR.ar.subVidDop="فيديو: دوبلر";
+ STR.en.subVidGns="Video: GNSS";STR.ar.subVidGns="فيديو: الملاحة";
 }
 function addSub(){try{
  if(typeof SUB==="undefined"||!SUB.space)return;
