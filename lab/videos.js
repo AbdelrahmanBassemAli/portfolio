@@ -118,6 +118,24 @@ const VIDEOS=[
   poster:{en:"media/sig-en.jpg",ar:"media/sig-ar.jpg"},
   title:{en:"Watch: digital vs analog signals",ar:"شاهد: الإشارات الرقمية والتناظرية"},
   hint:{en:"Narrated lesson: two states or a whole range, the Uno's ten-bit ADC, and why the Pi needs an MCP3008.",ar:"درس بالشرح الصوتي: حالتين أو مدى كامل، الـADC بتاع الأونو، وليه الباي محتاج MCP3008."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-pwm",area:"robotics",before:"elec",sub:"subVidPwm",
+  src:{en:"media/pwm-en.mp4",ar:"media/pwm-ar.mp4"},
+  poster:{en:"media/pwm-en.jpg",ar:"media/pwm-ar.jpg"},
+  title:{en:"Watch: PWM and duty cycle",ar:"شاهد: الـPWM ونسبة التشغيل"},
+  hint:{en:"Narrated lesson: flip a pin fast, set the duty cycle, and a digital pin pretends to be analog, for LEDs, motors and servos.",ar:"درس بالشرح الصوتي: بدّل الطرف بسرعة، وظبط نسبة التشغيل، والطرف الرقمي هيمثّل إنه تناظري، لليدات والموتورات والسيرفو."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-bus",area:"robotics",before:"elec",sub:"subVidBus",
+  src:{en:"media/bus-en.mp4",ar:"media/bus-ar.mp4"},
+  poster:{en:"media/bus-en.jpg",ar:"media/bus-ar.jpg"},
+  title:{en:"Watch: UART, I2C and SPI",ar:"شاهد: UART وI2C وSPI"},
+  hint:{en:"Narrated lesson: UART for one module, I2C for many sensors, SPI for speed, and how to find every sensor's address.",ar:"درس بالشرح الصوتي: UART لموديول واحد، وI2C لحساسات كتير، وSPI للسرعة، وإزاي تعرف عنوان كل حساس."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-mot",area:"robotics",before:"elec",sub:"subVidMot",
+  src:{en:"media/mot-en.mp4",ar:"media/mot-ar.mp4"},
+  poster:{en:"media/mot-en.jpg",ar:"media/mot-ar.jpg"},
+  title:{en:"Watch: motors and drivers",ar:"شاهد: الموتورات والـDrivers"},
+  hint:{en:"Narrated lesson: why a pin must never drive a motor, transistors and H-bridges, the flyback diode, and shared grounds.",ar:"درس بالشرح الصوتي: ليه ممنوع الطرف يشغّل موتور مباشرة، الترانزستور والـH-bridge، الدايود، والأرضي المشترك."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -141,6 +159,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidOhm="Video: Ohm";STR.ar.subVidOhm="فيديو: أوم";
  STR.en.subVidBrd="Video: breadboard";STR.ar.subVidBrd="فيديو: البريدبورد";
  STR.en.subVidSig="Video: signals";STR.ar.subVidSig="فيديو: الإشارات";
+ STR.en.subVidPwm="Video: PWM";STR.ar.subVidPwm="فيديو: PWM";
+ STR.en.subVidBus="Video: buses";STR.ar.subVidBus="فيديو: الناقلات";
+ STR.en.subVidMot="Video: motors";STR.ar.subVidMot="فيديو: الموتورات";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
