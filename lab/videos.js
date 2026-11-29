@@ -46,6 +46,24 @@ const VIDEOS=[
   poster:{en:"media/orb-en.jpg",ar:"media/orb-ar.jpg"},
   title:{en:"Watch: what is an orbit?",ar:"شاهد: يعني إيه مدار؟"},
   hint:{en:"Narrated lesson: falling that keeps missing the ground, and why astronauts float.",ar:"درس بالشرح الصوتي: سقوط بيفضل يغلط الأرض، وليه رواد الفضاء بيعوموا."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-kep",area:"space",before:"orbits",sub:"subVidKep",
+  src:{en:"media/kep-en.mp4",ar:"media/kep-ar.mp4"},
+  poster:{en:"media/kep-en.jpg",ar:"media/kep-ar.jpg"},
+  title:{en:"Watch: Kepler's three laws",ar:"شاهد: قوانين كبلر التلاتة"},
+  hint:{en:"Narrated lesson: ellipses with Earth at a focus, equal areas in equal times, and why bigger orbits take longer.",ar:"درس بالشرح الصوتي: قطع ناقص والأرض في بؤرة، مساحات متساوية في أزمنة متساوية، وليه المدار الأكبر بياخد وقت أطول."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-sat",area:"space",before:"orbits",sub:"subVidSat",
+  src:{en:"media/sat-en.mp4",ar:"media/sat-ar.mp4"},
+  poster:{en:"media/sat-en.jpg",ar:"media/sat-ar.jpg"},
+  title:{en:"Watch: anatomy of a satellite",ar:"شاهد: تشريح القمر الصناعي"},
+  hint:{en:"Narrated lesson: payload vs bus, power, computers, antennas, thermal, and CubeSats.",ar:"درس بالشرح الصوتي: الحمولة والجسم، الطاقة، الكمبيوتر، الهوائيات، الحرارة، والكيوبسات."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-adc",area:"space",before:"orbits",sub:"subVidAdc",
+  src:{en:"media/adc-en.mp4",ar:"media/adc-ar.mp4"},
+  poster:{en:"media/adc-en.jpg",ar:"media/adc-ar.jpg"},
+  title:{en:"Watch: attitude control (ADCS)",ar:"شاهد: التحكم في الاتجاه (ADCS)"},
+  hint:{en:"Narrated lesson: sensors that know the attitude, reaction wheels, magnetorquers, thrusters, and the Kalman filter.",ar:"درس بالشرح الصوتي: حساسات بتعرف الاتجاه، عجلات رد الفعل، مغناطيسات التحكم، الدافعات، وفلتر كالمان."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -57,6 +75,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidSso="Video: SSO";STR.ar.subVidSso="فيديو: SSO";
  STR.en.subVidHeo="Video: HEO";STR.ar.subVidHeo="فيديو: HEO";
  STR.en.subVidOrb="Video: orbits?";STR.ar.subVidOrb="فيديو: المدار؟";
+ STR.en.subVidKep="Video: Kepler";STR.ar.subVidKep="فيديو: كبلر";
+ STR.en.subVidSat="Video: anatomy";STR.ar.subVidSat="فيديو: التشريح";
+ STR.en.subVidAdc="Video: ADCS";STR.ar.subVidAdc="فيديو: ADCS";
 }
 function addSub(){try{
  if(typeof SUB==="undefined"||!SUB.space)return;
