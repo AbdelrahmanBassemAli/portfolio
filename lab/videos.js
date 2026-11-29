@@ -28,6 +28,24 @@ const VIDEOS=[
   poster:{en:"media/geo-en.jpg",ar:"media/geo-ar.jpg"},
   title:{en:"Watch: geostationary orbit (GEO)",ar:"شاهد: المدار الثابت GEO"},
   hint:{en:"Narrated lesson: parking over one spot on the equator, TV and weather satellites, and why the altitude is exact.",ar:"درس بالشرح الصوتي: الوقوف فوق نقطة واحدة على خط الاستواء، سواتل التلفزيون والطقس، وليه الارتفاع مظبوط."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-sso",area:"space",before:"orbits",sub:"subVidSso",
+  src:{en:"media/sso-en.mp4",ar:"media/sso-ar.mp4"},
+  poster:{en:"media/sso-en.jpg",ar:"media/sso-ar.jpg"},
+  title:{en:"Watch: SSO, the sun-synchronous orbit",ar:"شاهد: SSO، المدار المتزامن مع الشمس"},
+  hint:{en:"Narrated lesson: the near-polar orbit that follows the Sun, so every photo has the same light.",ar:"درس بالشرح الصوتي: المدار شبه القطبي اللي بيلحق الشمس، فكل صورة بنفس الإضاءة."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-heo",area:"space",before:"orbits",sub:"subVidHeo",
+  src:{en:"media/heo-en.mp4",ar:"media/heo-ar.mp4"},
+  poster:{en:"media/heo-en.jpg",ar:"media/heo-ar.jpg"},
+  title:{en:"Watch: HEO, the Molniya orbit",ar:"شاهد: HEO، مدار مولنيا"},
+  hint:{en:"Narrated lesson: the stretched ellipse that slows down over the far north.",ar:"درس بالشرح الصوتي: القطع الناقص المستطيل اللي بيهدى فوق أقصى الشمال."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-orb",area:"space",before:"orbits",sub:"subVidOrb",
+  src:{en:"media/orb-en.mp4",ar:"media/orb-ar.mp4"},
+  poster:{en:"media/orb-en.jpg",ar:"media/orb-ar.jpg"},
+  title:{en:"Watch: what is an orbit?",ar:"شاهد: يعني إيه مدار؟"},
+  hint:{en:"Narrated lesson: falling that keeps missing the ground, and why astronauts float.",ar:"درس بالشرح الصوتي: سقوط بيفضل يغلط الأرض، وليه رواد الفضاء بيعوموا."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -36,6 +54,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidLeo="Video: LEO";STR.ar.subVidLeo="فيديو: LEO";
  STR.en.subVidMeo="Video: MEO";STR.ar.subVidMeo="فيديو: MEO";
  STR.en.subVidGeo="Video: GEO";STR.ar.subVidGeo="فيديو: GEO";
+ STR.en.subVidSso="Video: SSO";STR.ar.subVidSso="فيديو: SSO";
+ STR.en.subVidHeo="Video: HEO";STR.ar.subVidHeo="فيديو: HEO";
+ STR.en.subVidOrb="Video: orbits?";STR.ar.subVidOrb="فيديو: المدار؟";
 }
 function addSub(){try{
  if(typeof SUB==="undefined"||!SUB.space)return;
