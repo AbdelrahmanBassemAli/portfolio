@@ -136,6 +136,24 @@ const VIDEOS=[
   poster:{en:"media/mot-en.jpg",ar:"media/mot-ar.jpg"},
   title:{en:"Watch: motors and drivers",ar:"شاهد: الموتورات والـDrivers"},
   hint:{en:"Narrated lesson: why a pin must never drive a motor, transistors and H-bridges, the flyback diode, and shared grounds.",ar:"درس بالشرح الصوتي: ليه ممنوع الطرف يشغّل موتور مباشرة، الترانزستور والـH-bridge، الدايود، والأرضي المشترك."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-pwr",area:"robotics",before:"elec",sub:"subVidPwr",
+  src:{en:"media/pwr-en.mp4",ar:"media/pwr-ar.mp4"},
+  poster:{en:"media/pwr-en.jpg",ar:"media/pwr-ar.jpg"},
+  title:{en:"Watch: power and safety rules",ar:"شاهد: قواعد الكهربا والأمان"},
+  hint:{en:"Narrated lesson: five small rules before power-up, right voltage, right polarity, no shorts, power off to rewire, and a solid supply.",ar:"درس بالشرح الصوتي: خمس قواعد صغيرة قبل التشغيل: فولت صح، قطبية صح، ممنوع الماس، افصل قبل التغيير، وشاحن محترم."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-btn",area:"robotics",before:"elec",sub:"subVidBtn",
+  src:{en:"media/btn-en.mp4",ar:"media/btn-ar.mp4"},
+  poster:{en:"media/btn-en.jpg",ar:"media/btn-ar.jpg"},
+  title:{en:"Watch: buttons, pull-ups and debounce",ar:"شاهد: الزراير والـpull-up والـdebounce"},
+  hint:{en:"Narrated lesson: floating pins, pull-up resistors, why pressed reads low, and debouncing the bounce.",ar:"درس بالشرح الصوتي: الطرف العايم، مقاومة الـpull-up، ليه مضغوط يعني واطي، وإزاي تعمل debounce للترعادة."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-nlt",area:"robotics",before:"elec",sub:"subVidNlt",
+  src:{en:"media/nlt-en.mp4",ar:"media/nlt-ar.mp4"},
+  poster:{en:"media/nlt-en.jpg",ar:"media/nlt-ar.jpg"},
+  title:{en:"Watch: build a night light",ar:"شاهد: ابني أباجورة بالحساس"},
+  hint:{en:"Narrated project: an LDR night light, a voltage divider for sensing, a PWM pin for dimming, and three lines of code.",ar:"مشروع بالشرح الصوتي: أباجورة بالـLDR، مقسّم جهد للإحساس، وطرف PWM للتعتيم، وتلات سطور كود."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -162,6 +180,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidPwm="Video: PWM";STR.ar.subVidPwm="فيديو: PWM";
  STR.en.subVidBus="Video: buses";STR.ar.subVidBus="فيديو: الناقلات";
  STR.en.subVidMot="Video: motors";STR.ar.subVidMot="فيديو: الموتورات";
+ STR.en.subVidPwr="Video: power rules";STR.ar.subVidPwr="فيديو: قواعد الكهربا";
+ STR.en.subVidBtn="Video: buttons";STR.ar.subVidBtn="فيديو: الزراير";
+ STR.en.subVidNlt="Video: night light";STR.ar.subVidNlt="فيديو: الأباجورة";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
