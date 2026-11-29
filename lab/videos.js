@@ -82,6 +82,24 @@ const VIDEOS=[
   poster:{en:"media/gns-en.jpg",ar:"media/gns-ar.jpg"},
   title:{en:"Watch: GNSS constellations and accuracy",ar:"شاهد: كوكبات الملاحة والدقة"},
   hint:{en:"Narrated lesson: GPS, GLONASS, Galileo, BeiDou, error sources, DOP geometry, and fixes from meters to centimeters.",ar:"درس بالشرح الصوتي: GPS وGLONASS وGalileo وBeiDou، مصادر الخطأ، هندسة DOP، وتصحيحات من أمتار لسنتيمترات."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-rel",area:"space",before:"orbits",sub:"subVidRel",
+  src:{en:"media/rel-en.mp4",ar:"media/rel-ar.mp4"},
+  poster:{en:"media/rel-en.jpg",ar:"media/rel-ar.jpg"},
+  title:{en:"Watch: relativity inside your phone",ar:"شاهد: النسبية جوه تليفونك"},
+  hint:{en:"Narrated lesson: why GPS clocks run 38 microseconds fast every day, and how engineers fix it.",ar:"درس بالشرح الصوتي: ليه ساعات GPS بتسبق 38 ميكروثانية كل يوم، والمهندسين بيصلحوها إزاي."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-nav",area:"space",before:"orbits",sub:"subVidNav",
+  src:{en:"media/nav-en.mp4",ar:"media/nav-ar.mp4"},
+  poster:{en:"media/nav-en.jpg",ar:"media/nav-ar.jpg"},
+  title:{en:"Watch: navigation for robots and spacecraft",ar:"شاهد: الملاحة للروبوتات والفضاء"},
+  hint:{en:"Narrated lesson: IMU drift, GNSS fixes, cameras and lidar, the Kalman filter, visual odometry, and SLAM.",ar:"درس بالشرح الصوتي: انحراف الـIMU، تحديد الأقمار، الكاميرات والليدار، فلتر كالمان، الـvisual odometry، والـSLAM."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-deb",area:"space",before:"orbits",sub:"subVidDeb",
+  src:{en:"media/deb-en.mp4",ar:"media/deb-ar.mp4"},
+  poster:{en:"media/deb-en.jpg",ar:"media/deb-ar.jpg"},
+  title:{en:"Watch: space debris and safety",ar:"شاهد: حطام الفضاء والأمان"},
+  hint:{en:"Narrated lesson: junk at 8 km/s, tracking and dodging, end-of-life rules, and the Kessler syndrome.",ar:"درس بالشرح الصوتي: حطام بسرعة 8 كم/ث، التتبع والتفادي، قواعد نهاية العمر، ومتلازمة كيسلر."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -99,6 +117,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidHoh="Video: Hohmann";STR.ar.subVidHoh="فيديو: هومان";
  STR.en.subVidDop="Video: Doppler";STR.ar.subVidDop="فيديو: دوبلر";
  STR.en.subVidGns="Video: GNSS";STR.ar.subVidGns="فيديو: الملاحة";
+ STR.en.subVidRel="Video: relativity";STR.ar.subVidRel="فيديو: النسبية";
+ STR.en.subVidNav="Video: nav";STR.ar.subVidNav="فيديو: فين أنا؟";
+ STR.en.subVidDeb="Video: debris";STR.ar.subVidDeb="فيديو: الحطام";
 }
 function addSub(){try{
  if(typeof SUB==="undefined"||!SUB.space)return;
