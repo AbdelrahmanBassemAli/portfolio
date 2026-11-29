@@ -100,6 +100,24 @@ const VIDEOS=[
   poster:{en:"media/deb-en.jpg",ar:"media/deb-ar.jpg"},
   title:{en:"Watch: space debris and safety",ar:"شاهد: حطام الفضاء والأمان"},
   hint:{en:"Narrated lesson: junk at 8 km/s, tracking and dodging, end-of-life rules, and the Kessler syndrome.",ar:"درس بالشرح الصوتي: حطام بسرعة 8 كم/ث، التتبع والتفادي، قواعد نهاية العمر، ومتلازمة كيسلر."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-ohm",area:"robotics",before:"elec",sub:"subVidOhm",
+  src:{en:"media/ohm-en.mp4",ar:"media/ohm-ar.mp4"},
+  poster:{en:"media/ohm-en.jpg",ar:"media/ohm-ar.jpg"},
+  title:{en:"Watch: Ohm's law and resistors",ar:"شاهد: قانون أوم والمقاومات"},
+  hint:{en:"Narrated lesson: voltage pushes, current flows, resistance holds it back, and one line of arithmetic keeps your LED alive.",ar:"درس بالشرح الصوتي: الجهد بيدفع، والتيار بيمشي، والمقاومة بتمسكه، وسطر حساب واحد بيخلي الـLED عايش."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-brd",area:"robotics",before:"elec",sub:"subVidBrd",
+  src:{en:"media/brd-en.mp4",ar:"media/brd-ar.mp4"},
+  poster:{en:"media/brd-en.jpg",ar:"media/brd-ar.jpg"},
+  title:{en:"Watch: breadboard basics",ar:"شاهد: أساسيات البريدبورد"},
+  hint:{en:"Narrated lesson: power rails, columns of five, the gap in the middle, and one shared ground, no soldering.",ar:"درس بالشرح الصوتي: سكك الكهربا، أعمدة من خمسة، الفاصل في النص، وأرضي واحد مشترك، من غير لحام."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-sig",area:"robotics",before:"elec",sub:"subVidSig",
+  src:{en:"media/sig-en.mp4",ar:"media/sig-ar.mp4"},
+  poster:{en:"media/sig-en.jpg",ar:"media/sig-ar.jpg"},
+  title:{en:"Watch: digital vs analog signals",ar:"شاهد: الإشارات الرقمية والتناظرية"},
+  hint:{en:"Narrated lesson: two states or a whole range, the Uno's ten-bit ADC, and why the Pi needs an MCP3008.",ar:"درس بالشرح الصوتي: حالتين أو مدى كامل، الـADC بتاع الأونو، وليه الباي محتاج MCP3008."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -120,11 +138,14 @@ if(typeof STR!=="undefined"){
  STR.en.subVidRel="Video: relativity";STR.ar.subVidRel="فيديو: النسبية";
  STR.en.subVidNav="Video: nav";STR.ar.subVidNav="فيديو: فين أنا؟";
  STR.en.subVidDeb="Video: debris";STR.ar.subVidDeb="فيديو: الحطام";
+ STR.en.subVidOhm="Video: Ohm";STR.ar.subVidOhm="فيديو: أوم";
+ STR.en.subVidBrd="Video: breadboard";STR.ar.subVidBrd="فيديو: البريدبورد";
+ STR.en.subVidSig="Video: signals";STR.ar.subVidSig="فيديو: الإشارات";
 }
 function addSub(){try{
- if(typeof SUB==="undefined"||!SUB.space)return;
- for(let i=VIDEOS.length-1;i>=0;i--){const v=VIDEOS[i];
-  if(!SUB.space.some(x=>x[0]==="#"+v.id))SUB.space.unshift(["#"+v.id,v.sub]);}
+ if(typeof SUB==="undefined")return;
+ for(let i=VIDEOS.length-1;i>=0;i--){const v=VIDEOS[i];const s=SUB[v.area];
+  if(s&&!s.some(x=>x[0]==="#"+v.id))s.unshift(["#"+v.id,v.sub]);}
 }catch(e){}}
 function mount(v){
  const area=document.getElementById("area-"+v.area);if(!area)return;
