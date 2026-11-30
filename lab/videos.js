@@ -190,6 +190,24 @@ const VIDEOS=[
   poster:{en:"media/inp-en.jpg",ar:"media/inp-ar.jpg"},
   title:{en:"Watch: button input, reading the world",ar:"شاهد: مدخل الزرار، قراءة العالم"},
   hint:{en:"Narrated lesson: a Button object reads a pin and runs your function when pressed, no loop needed.",ar:"درس بالشرح الصوتي: كائن Button بيقرا الطرف وبينفّذ الدالة عند الضغط، من غير حلقة."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-mlw",area:"ai",before:"aiLessonsPanel",sub:"subVidMlw",
+  src:{en:"media/mlw-en.mp4",ar:"media/mlw-ar.mp4"},
+  poster:{en:"media/mlw-en.jpg",ar:"media/mlw-ar.jpg"},
+  title:{en:"Watch: what is machine learning?",ar:"شاهد: يعني إيه تعلّم آلة؟"},
+  hint:{en:"Narrated lesson: you write the rules, or the computer finds them from examples, and the three families of learning.",ar:"درس بالشرح الصوتي: يا إنت تكتب القواعد، يا الكمبيوتر يلاقيها من الأمثلة، والتلات عائلات للتعلّم."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-npy",area:"ai",before:"aiLessonsPanel",sub:"subVidNpy",
+  src:{en:"media/npy-en.mp4",ar:"media/npy-ar.mp4"},
+  poster:{en:"media/npy-en.jpg",ar:"media/npy-ar.jpg"},
+  title:{en:"Watch: data with NumPy",ar:"شاهد: البيانات مع NumPy"},
+  hint:{en:"Narrated lesson: arrays hold many numbers, work without loops, and come with statistics built in.",ar:"درس بالشرح الصوتي: المصفوفات بتشيل أرقام كتير، بتشتغل من غير حلقات، ومعاها إحصاء جاهز."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-reg",area:"ai",before:"aiLessonsPanel",sub:"subVidReg",
+  src:{en:"media/reg-en.mp4",ar:"media/reg-ar.mp4"},
+  poster:{en:"media/reg-en.jpg",ar:"media/reg-ar.jpg"},
+  title:{en:"Watch: your first model, linear regression",ar:"شاهد: أول نموذج ليك، الانحدار الخطي"},
+  hint:{en:"Narrated lesson: fit finds the best line, predict reads it, and the errors say how much to trust it.",ar:"درس بالشرح الصوتي: fit بتلاقي أفضل خط، وpredict بتقراه، والأخطاء بتقول تثق قد إيه."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -225,6 +243,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidFun="Video: functions";STR.ar.subVidFun="فيديو: الدوال";
  STR.en.subVidGio="Video: GPIO";STR.ar.subVidGio="فيديو: GPIO";
  STR.en.subVidInp="Video: button input";STR.ar.subVidInp="فيديو: الزرار";
+ STR.en.subVidMlw="Video: what is ML";STR.ar.subVidMlw="فيديو: يعني إيه ML";
+ STR.en.subVidNpy="Video: NumPy";STR.ar.subVidNpy="فيديو: NumPy";
+ STR.en.subVidReg="Video: regression";STR.ar.subVidReg="فيديو: الانحدار";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;

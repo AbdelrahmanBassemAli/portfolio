@@ -64,7 +64,7 @@ function buildAi(){
     <div class="sliders"><label><span><b data-i18n="knnK"></b> <output id="kOut"></output></span><input type="range" id="kIn" min="1" max="9" step="2" value="3"></label></div>
     <div class="readouts" id="knnRead"></div>
   </section>
-  <section class="panel"><h2 data-i18n="aiLessonsTitle"></h2><div class="lessons" id="aiLessons"></div></section>`;
+  <section class="panel" id="aiLessonsPanel"><h2 data-i18n="aiLessonsTitle"></h2><div class="lessons" id="aiLessons"></div></section>`;
   regCtx=fitCanvas(document.getElementById("regCanvas"),RW,RH);
   knnCtx=fitCanvas(document.getElementById("knnCanvas"),KW,KH);
   seedReg();seedKnn();
