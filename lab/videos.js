@@ -226,6 +226,18 @@ const VIDEOS=[
   poster:{en:"media/net-en.jpg",ar:"media/net-ar.jpg"},
   title:{en:"Watch: a tiny neural network",ar:"شاهد: شبكة عصبية صغيرة"},
   hint:{en:"Narrated lesson: weighted sums plus bends, arranged in layers, trained by measuring the miss and nudging the weights.",ar:"درس بالشرح الصوتي: مجاميع مرجحة زائد انحناءات، مترتبة في طبقات، وبتتدرب بقياس الغلطة وتحريك الأوزان."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-ocv",area:"ai",before:"aiLessonsPanel",sub:"subVidOcv",
+  src:{en:"media/ocv-en.mp4",ar:"media/ocv-ar.mp4"},
+  poster:{en:"media/ocv-en.jpg",ar:"media/ocv-ar.jpg"},
+  title:{en:"Watch: seeing with OpenCV",ar:"شاهد: الرؤية بـOpenCV"},
+  hint:{en:"Narrated lesson: frames are arrays, grey simplifies, blur smooths, Canny finds edges, and models find things.",ar:"درس بالشرح الصوتي: الإطارات مصفوفات، والرمادي بيبسط، والتغبيش بينعم، وCanny بيلاقي الحواف، والنماذج بتلاقي الحاجات."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-ano",area:"ai",before:"aiLessonsPanel",sub:"subVidAno",
+  src:{en:"media/ano-en.mp4",ar:"media/ano-ar.mp4"},
+  poster:{en:"media/ano-en.jpg",ar:"media/ano-ar.jpg"},
+  title:{en:"Watch: spot a bad sensor reading",ar:"شاهد: اكتشف قراءة حساس غلط"},
+  hint:{en:"Narrated lesson: telemetry flows in, the mean and standard deviation describe normal, and the z-score flags the rest.",ar:"درس بالشرح الصوتي: التليمترية بتدخل، والمتوسط والانحراف المعياري بيوصفوا الطبيعي، والـz-score بيعلم على الباقي."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -267,6 +279,8 @@ if(typeof STR!=="undefined"){
  STR.en.subVidKnn="Video: k-NN";STR.ar.subVidKnn="فيديو: الجيران";
  STR.en.subVidOvr="Video: overfitting";STR.ar.subVidOvr="فيديو: الحفظ الأعمى";
  STR.en.subVidNet="Video: neural net";STR.ar.subVidNet="فيديو: شبكة عصبية";
+ STR.en.subVidOcv="Video: OpenCV";STR.ar.subVidOcv="فيديو: OpenCV";
+ STR.en.subVidAno="Video: anomalies";STR.ar.subVidAno="فيديو: الشذوذ";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
