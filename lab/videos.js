@@ -172,6 +172,24 @@ const VIDEOS=[
   poster:{en:"media/loo-en.jpg",ar:"media/loo-ar.jpg"},
   title:{en:"Watch: loops, for and while",ar:"شاهد: الحلقات for وwhile"},
   hint:{en:"Narrated lesson: repeating with for and range, looping with while, and avoiding infinite loops.",ar:"درس بالشرح الصوتي: التكرار بـfor وrange، الحلقات بـwhile، وإزاي تتجنب الحلقة اللانهائية."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-fun",area:"robotics",before:"python",sub:"subVidFun",
+  src:{en:"media/fun-en.mp4",ar:"media/fun-ar.mp4"},
+  poster:{en:"media/fun-en.jpg",ar:"media/fun-ar.jpg"},
+  title:{en:"Watch: functions, your own commands",ar:"شاهد: الدوال، أوامر من صنعك"},
+  hint:{en:"Narrated lesson: def builds a function, arguments feed it data, and return hands back a result.",ar:"درس بالشرح الصوتي: def بتبني دالة، والمدخلات بتغذّيها بالبيانات، وreturn بترجّع النتيجة."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-gio",area:"robotics",before:"python",sub:"subVidGio",
+  src:{en:"media/gio-en.mp4",ar:"media/gio-ar.mp4"},
+  poster:{en:"media/gio-en.jpg",ar:"media/gio-ar.jpg"},
+  title:{en:"Watch: GPIO, blink an LED on the Pi",ar:"شاهد: GPIO، ومّض LED على الباي"},
+  hint:{en:"Narrated lesson: gpiozero turns pins into Python objects, and an LED on GPIO17 blinks in two lines.",ar:"درس بالشرح الصوتي: gpiozero بتحوّل الأطراف لكائنات بايثون، وLED على GPIO17 بيومض بسطرين."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-inp",area:"robotics",before:"python",sub:"subVidInp",
+  src:{en:"media/inp-en.mp4",ar:"media/inp-ar.mp4"},
+  poster:{en:"media/inp-en.jpg",ar:"media/inp-ar.jpg"},
+  title:{en:"Watch: button input, reading the world",ar:"شاهد: مدخل الزرار، قراءة العالم"},
+  hint:{en:"Narrated lesson: a Button object reads a pin and runs your function when pressed, no loop needed.",ar:"درس بالشرح الصوتي: كائن Button بيقرا الطرف وبينفّذ الدالة عند الضغط، من غير حلقة."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -204,6 +222,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidPrn="Video: first program";STR.ar.subVidPrn="فيديو: أول برنامج";
  STR.en.subVidVar="Video: variables";STR.ar.subVidVar="فيديو: المتغيرات";
  STR.en.subVidLoo="Video: loops";STR.ar.subVidLoo="فيديو: الحلقات";
+ STR.en.subVidFun="Video: functions";STR.ar.subVidFun="فيديو: الدوال";
+ STR.en.subVidGio="Video: GPIO";STR.ar.subVidGio="فيديو: GPIO";
+ STR.en.subVidInp="Video: button input";STR.ar.subVidInp="فيديو: الزرار";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
