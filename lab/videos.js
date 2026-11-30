@@ -154,6 +154,24 @@ const VIDEOS=[
   poster:{en:"media/nlt-en.jpg",ar:"media/nlt-ar.jpg"},
   title:{en:"Watch: build a night light",ar:"شاهد: ابني أباجورة بالحساس"},
   hint:{en:"Narrated project: an LDR night light, a voltage divider for sensing, a PWM pin for dimming, and three lines of code.",ar:"مشروع بالشرح الصوتي: أباجورة بالـLDR، مقسّم جهد للإحساس، وطرف PWM للتعتيم، وتلات سطور كود."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-prn",area:"robotics",before:"python",sub:"subVidPrn",
+  src:{en:"media/prn-en.mp4",ar:"media/prn-ar.mp4"},
+  poster:{en:"media/prn-en.jpg",ar:"media/prn-ar.jpg"},
+  title:{en:"Watch: your first Python program",ar:"شاهد: أول برنامج بايثون ليك"},
+  hint:{en:"Narrated lesson: what a program is, the print function, strings in quotes, and running your first line.",ar:"درس بالشرح الصوتي: يعني إيه برنامج، دالة print، النصوص بين علامات التنصيص، وتشغيل أول سطر."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-var",area:"robotics",before:"python",sub:"subVidVar",
+  src:{en:"media/var-en.mp4",ar:"media/var-ar.mp4"},
+  poster:{en:"media/var-en.jpg",ar:"media/var-ar.jpg"},
+  title:{en:"Watch: variables and naming",ar:"شاهد: المتغيرات والتسمية"},
+  hint:{en:"Narrated lesson: variables as named boxes, assignment, types (string, int, float, bool), and naming rules.",ar:"درس بالشرح الصوتي: المتغيرات كعلب ليها أسماء، الإسناد، الأنواع string وint وfloat وbool، وقواعد التسمية."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-loo",area:"robotics",before:"python",sub:"subVidLoo",
+  src:{en:"media/loo-en.mp4",ar:"media/loo-ar.mp4"},
+  poster:{en:"media/loo-en.jpg",ar:"media/loo-ar.jpg"},
+  title:{en:"Watch: loops, for and while",ar:"شاهد: الحلقات for وwhile"},
+  hint:{en:"Narrated lesson: repeating with for and range, looping with while, and avoiding infinite loops.",ar:"درس بالشرح الصوتي: التكرار بـfor وrange، الحلقات بـwhile، وإزاي تتجنب الحلقة اللانهائية."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -183,6 +201,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidPwr="Video: power rules";STR.ar.subVidPwr="فيديو: قواعد الكهربا";
  STR.en.subVidBtn="Video: buttons";STR.ar.subVidBtn="فيديو: الزراير";
  STR.en.subVidNlt="Video: night light";STR.ar.subVidNlt="فيديو: الأباجورة";
+ STR.en.subVidPrn="Video: first program";STR.ar.subVidPrn="فيديو: أول برنامج";
+ STR.en.subVidVar="Video: variables";STR.ar.subVidVar="فيديو: المتغيرات";
+ STR.en.subVidLoo="Video: loops";STR.ar.subVidLoo="فيديو: الحلقات";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
