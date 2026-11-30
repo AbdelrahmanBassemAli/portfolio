@@ -208,6 +208,24 @@ const VIDEOS=[
   poster:{en:"media/reg-en.jpg",ar:"media/reg-ar.jpg"},
   title:{en:"Watch: your first model, linear regression",ar:"شاهد: أول نموذج ليك، الانحدار الخطي"},
   hint:{en:"Narrated lesson: fit finds the best line, predict reads it, and the errors say how much to trust it.",ar:"درس بالشرح الصوتي: fit بتلاقي أفضل خط، وpredict بتقراه، والأخطاء بتقول تثق قد إيه."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-knn",area:"ai",before:"aiLessonsPanel",sub:"subVidKnn",
+  src:{en:"media/knn-en.mp4",ar:"media/knn-ar.mp4"},
+  poster:{en:"media/knn-en.jpg",ar:"media/knn-ar.jpg"},
+  title:{en:"Watch: k-nearest neighbors",ar:"شاهد: أقرب الجيران"},
+  hint:{en:"Narrated lesson: every example is a dot, distance measures similarity, and the k closest neighbors vote.",ar:"درس بالشرح الصوتي: كل مثال نقطة، والمسافة بتقيس التشابه، وأقرب كاف جار بيصوتوا."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-ovr",area:"ai",before:"aiLessonsPanel",sub:"subVidOvr",
+  src:{en:"media/ovr-en.mp4",ar:"media/ovr-ar.mp4"},
+  poster:{en:"media/ovr-en.jpg",ar:"media/ovr-ar.jpg"},
+  title:{en:"Watch: overfitting, when memorizing fails",ar:"شاهد: الحفظ الأعمى، لما الحفظ يبوظ"},
+  hint:{en:"Narrated lesson: perfect on training data can mean lost on new data. Watch test error and stop at the sweet spot.",ar:"درس بالشرح الصوتي: المثالية مع بيانات التدريب ممكن تعني تايه مع الجديدة. راقب خطأ الاختبار وقف عند النقطة المثالية."},
+  credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}},
+ {id:"vid-net",area:"ai",before:"aiLessonsPanel",sub:"subVidNet",
+  src:{en:"media/net-en.mp4",ar:"media/net-ar.mp4"},
+  poster:{en:"media/net-en.jpg",ar:"media/net-ar.jpg"},
+  title:{en:"Watch: a tiny neural network",ar:"شاهد: شبكة عصبية صغيرة"},
+  hint:{en:"Narrated lesson: weighted sums plus bends, arranged in layers, trained by measuring the miss and nudging the weights.",ar:"درس بالشرح الصوتي: مجاميع مرجحة زائد انحناءات، مترتبة في طبقات، وبتتدرب بقياس الغلطة وتحريك الأوزان."},
   credit:{en:"Earth texture: Solar System Scope.",ar:"نسيج الأرض: Solar System Scope."}}
 ];
 const L=()=>(typeof LANG!=="undefined"&&LANG==="ar")?"ar":"en";
@@ -246,6 +264,9 @@ if(typeof STR!=="undefined"){
  STR.en.subVidMlw="Video: what is ML";STR.ar.subVidMlw="فيديو: يعني إيه ML";
  STR.en.subVidNpy="Video: NumPy";STR.ar.subVidNpy="فيديو: NumPy";
  STR.en.subVidReg="Video: regression";STR.ar.subVidReg="فيديو: الانحدار";
+ STR.en.subVidKnn="Video: k-NN";STR.ar.subVidKnn="فيديو: الجيران";
+ STR.en.subVidOvr="Video: overfitting";STR.ar.subVidOvr="فيديو: الحفظ الأعمى";
+ STR.en.subVidNet="Video: neural net";STR.ar.subVidNet="فيديو: شبكة عصبية";
 }
 function addSub(){try{
  if(typeof SUB==="undefined")return;
