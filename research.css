@@ -1,0 +1,15 @@
+.rs-section{position:relative;padding:clamp(56px,9vw,110px) 0}
+.rs-wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.rs-section .eyebrow{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.rs-section h2{margin:0 0 12px;font:600 clamp(30px,5vw,52px)/1.08 "Space Grotesk",sans-serif;color:var(--ink,#f0f4ff)}
+.rs-lead{max-width:640px;margin:0 0 32px;color:var(--muted,#a0aec5);font-size:17px;line-height:1.6}
+.rs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.rs-card{position:relative;padding:26px;border-radius:20px;background:linear-gradient(160deg,#0f1c3ccc,#0b1529cc);border:1px solid #56e4ff30;box-shadow:0 24px 60px -30px #000c;overflow:hidden}
+.rs-card:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,#56e4ff,#ac8bff)}
+.rs-tag{display:inline-block;padding:4px 10px;border-radius:999px;font:600 11px/1.4 "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffd36b;background:#ffd36b14;border:1px solid #ffd36b44}
+.rs-card h3{margin:14px 0 10px;font:600 22px/1.25 "Space Grotesk",sans-serif;color:var(--ink,#f0f4ff)}
+.rs-card p{margin:0 0 16px;color:var(--muted,#a0aec5);line-height:1.6;font-size:15.5px}
+.rs-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.rs-chips li{padding:5px 11px;border-radius:999px;font-size:13px;color:#cfe9ff;background:#56e4ff12;border:1px solid #56e4ff30}
+.rs-note{margin-top:22px;color:var(--muted,#a0aec5);font-size:14px}
+.rs-note a{color:#56e4ff}
