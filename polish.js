@@ -88,3 +88,18 @@ function fix(root){
 fix();
 new MutationObserver(function(){fix()}).observe(document.body,{childList:true,subtree:true});
 })();
+
+/* performance: lazy-load and async-decode images below the first screen */
+(function(){
+"use strict";
+function lazy(){
+ document.querySelectorAll("img").forEach(function(i){
+  if(i.dataset.lz)return;i.dataset.lz="1";
+  i.decoding="async";
+  var r=i.getBoundingClientRect();
+  if(r.top>innerHeight*1.5&&!i.getAttribute("loading"))i.loading="lazy";
+ });
+}
+lazy();
+new MutationObserver(lazy).observe(document.body,{childList:true,subtree:true});
+})();
