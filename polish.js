@@ -103,3 +103,20 @@ function lazy(){
 lazy();
 new MutationObserver(lazy).observe(document.body,{childList:true,subtree:true});
 })();
+
+/* top navigation: add Research and Nujoom links after Projects */
+(function(){
+"use strict";
+function nav(){
+ var n=document.querySelector("header.site-header nav");
+ if(!n||n.querySelector('a[href="#research"]'))return;
+ var p=n.querySelector('a[href="#projects"]');
+ if(!p)return;
+ var r=p.cloneNode(true),j=p.cloneNode(true);
+ r.className="nav-extra";r.setAttribute("href","#research");r.textContent="Research";r.removeAttribute("aria-current");r.classList.remove("active");
+ j.className="nav-extra";j.setAttribute("href","#nujoom");j.textContent="Nujoom";j.removeAttribute("aria-current");j.classList.remove("active");
+ p.after(r);r.after(j);
+}
+nav();
+new MutationObserver(nav).observe(document.body,{childList:true,subtree:true});
+})();
