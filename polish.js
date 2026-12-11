@@ -60,3 +60,31 @@ addEventListener("keydown",function(e){
  }
 });
 })();
+
+/* accessibility: descriptive alt text for images the React bundle renders without one */
+(function(){
+"use strict";
+var ALT={
+ "portrait.jpg":"Abdelrahman Bassem Ali, smiling, in a dark suit",
+ "iss.jpg":"The International Space Station above Earth (NASA)",
+ "rover-final.jpg":"The finished six-wheeled Space Exploration Rover",
+ "solar-panel.jpg":"Solar panel used in the rover power subsystem",
+ "cubesat-hands.jpg":"Hands holding a CubeSat model",
+ "robot-car.jpg":"Student robot car built in a robotics workshop",
+ "rover-01.jpg":"Rover test footage, clip 1",
+ "rover-02.jpg":"Rover test footage, clip 2",
+ "rover-03.jpg":"Rover test footage, clip 3"
+};
+function fix(root){
+ (root||document).querySelectorAll("img").forEach(function(i){
+  if(i.getAttribute("alt"))return;
+  var f=(i.getAttribute("src")||"").split("?")[0].split("/").pop();
+  if(ALT[f]){
+   if(i.closest&&i.closest(".brand")){i.setAttribute("alt","");return}
+   i.setAttribute("alt",ALT[f]);
+  }
+ });
+}
+fix();
+new MutationObserver(function(){fix()}).observe(document.body,{childList:true,subtree:true});
+})();
