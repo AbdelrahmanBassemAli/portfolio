@@ -3,13 +3,13 @@
 "use strict";
 var HTML='<div class="rs-wrap"><div class="eyebrow"><span class="status-dot"></span> RESEARCH / IN PROGRESS</div>'+
 '<h2>Research I am building.</h2>'+
-'<p class="rs-lead">Alongside engineering and teaching, I am working on research at the intersection of space, AI and robotics. Both papers are still in progress, so no results are claimed here yet.</p>'+
+'<p class="rs-lead">Alongside engineering and teaching, I am working on research at the intersection of space, AI and robotics. Results will be added here once the papers are released.</p>'+
 '<div class="rs-grid">'+
 '<article class="rs-card"><span class="rs-tag">In progress</span><h3>AI perception for lunar south-pole rovers</h3>'+
 '<p>Rovers near the lunar south pole face long shadows and extreme, low-angle lighting. This project studies how depth and foundation models can support hazard detection there, and how to estimate their uncertainty so a rover knows when not to trust its own vision.</p>'+
 '<ul class="rs-chips"><li>Computer vision</li><li>Depth estimation</li><li>Foundation models</li><li>Uncertainty</li><li>Hazard detection</li></ul></article>'+
-'<article class="rs-card"><span class="rs-tag">Paper in preparation</span><h3>CRAST: spacecraft collision-risk forecasting</h3>'+
-'<p>A machine-learning approach to forecasting collision risk between spacecraft, using the ESA Kelvins collision-avoidance dataset. I am working on improving the model; the paper is being prepared in IEEE style with a supervising doctor.</p>'+
+'<article class="rs-card"><span class="rs-tag">Manuscript nearly complete</span><h3>CRAST: spacecraft collision-risk forecasting</h3>'+
+'<p>A machine-learning approach to forecasting collision risk between spacecraft, using the ESA Kelvins collision-avoidance dataset. The manuscript is nearly complete, written in IEEE style and being finalized with a supervising doctor.</p>'+
 '<ul class="rs-chips"><li>Machine learning</li><li>Space safety</li><li>ESA Kelvins dataset</li><li>Time-series forecasting</li></ul></article>'+
 '</div>'+
 '<p class="rs-note">Open to MSc and research-assistant opportunities in robotics, space and AI. <a href="#contact">Get in touch</a>.</p></div>';
